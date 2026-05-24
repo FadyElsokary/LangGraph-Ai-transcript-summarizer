@@ -1,0 +1,12 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+# Environment Variables (sensitive!)
+.env
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+# Mac files
+.DS_Store
